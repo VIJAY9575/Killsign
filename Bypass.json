@@ -1,10 +1,10 @@
-            {
-    "serverstatus":"true",
-    "noticemode":"true",
-    "dataclearmode":"false",
-    "servermeassage":"Wait We Are Working On a new Update ! @CHIKU_OWNER",
-    "opentime":" Wait For Some Time ⚡",
-    "libs":"https://github.com/VIJAY9575/Killsign/raw/refs/heads/main/libbgmi.zip",
-    "notice_title":"🥰SIGN ACTIVE DONE🥰",
-    "notice_body":""
+{
+  "credit": "@BGMI_SRC_FILES_OWNER",
+  "show_dialog": false,
+  "title": "🚀 Update Available",
+  "subtitle": "✨ New Version Release ✨",
+  "whatsnew": "• DM Owner To Renew\n• Fixed major bugs\n• Enhanced security layers\n• Faaaaaaaaaaaaaaahhhhhhhhhh",
+  "btn_update": "Update Now",
+  "btn_exit": "Exit",
+  "link": "https://t.me/+V8ISNYJfrhlkOWZl"
 }
